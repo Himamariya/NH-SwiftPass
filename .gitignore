@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.sqlite3
+.venv/
+venv/
+
+# Uploaded media and generated results
+numplate/media/
+numplate/*.csv
+*.mp4
+*.avi
+
+# Environment variables
+.env
+.env.local
